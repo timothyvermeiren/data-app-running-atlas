@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Timothy’s Running Atlas</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="tip" class="tip" hidden></div>
+    <!-- Static stand-in for the Tableau Extensions API: answers the app's queries from data/running-snapshot.json. -->
+    <script src="src/snapshot.js"></script>
+    <script src="src/static-host.js"></script>
+    <!-- Vendored country borders + ISO/continent metadata. Sets window.GEO_DATA. No network. -->
+    <script src="src/geodata.js"></script>
+    <script src="src/poster.js"></script>
+    <script src="src/art.js"></script>
+    <script src="src/rhythm.js"></script>
+    <script src="src/app.js"></script>
+  </body>
+</html>
